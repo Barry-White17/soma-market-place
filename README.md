@@ -17,6 +17,8 @@ TECH STACK
 * BACKEND: Node.js, npm, Express, MongoDB
 * TESTING: Jest, React-testing-library
 
+ PROJECT STRUCTURE
+
 project-root/
 ├── frontend/
 │   ├── ...
