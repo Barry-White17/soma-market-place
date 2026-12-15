@@ -42,6 +42,7 @@ PRE-Requisites
 Frontend Setup
 
 1 Navigate to Frontend Directory
+
  cd frontend
 
 2 Install dependencies
