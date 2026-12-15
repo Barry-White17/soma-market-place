@@ -17,18 +17,6 @@ TECH STACK
 * BACKEND: Node.js, npm, Express, MongoDB
 * TESTING: Jest, React-testing-library
 
- PROJECT STRUCTURE
-
-project-root/
-├── frontend/
-│   ├── ...
-│   └── package.json
-│
-├── backend/
-│   ├── ...
-│   └── package.json
-│
-└── README.md
 
 GETTING STARTED
 
@@ -46,33 +34,42 @@ Frontend Setup
  cd frontend
 
 2 Install dependencies
+
  npm install
 
 3 Build for production
+
  npm run build
 
 4 Start the development server
+
  npm run start
 
 5 Run frontend tests
+
  npm run test
 
 
 BACKEND SETUP
 
 1 Navigate to frontend directory
+
  cd backend
 
 2 Install dependencies
+
  npm install
 
 3 Start node server
+
  npm run start
 
 4 Start node server with HMR
+
  npm run dev
 
 5 Run Backend tests
+
  npm run test
 
 HAPPY HACKING
