@@ -1,33 +1,46 @@
-E-Commerce Platform with Live bids and Auctions
+**E-Commerce Platform with Live bids and Auctions**
 
 Live Url: https://soma-market-place-frontend.vercel.app
 
 A full-stack E-commerce platform for placing bids and auctions on products in real time
 
-FEATURES
+**FEATURES**
 
 * Payment with stripe
 * Socket.IO for real-time operations
 * Frontend and backend architecture
 * Development and production build support
 
-TECH STACK
+**TECH STACK**
 
 * FRONTEND: Node.js, npm, React, Socket.io-client, React-Query
 * BACKEND: Node.js, npm, Express, MongoDB
 * TESTING: Jest, React-testing-library
 
 
-GETTING STARTED
+**PROJECT STRUCTURE**
 
-PRE-Requisites
+project-root/
+├── frontend/
+│   ├── ...
+│   └── package.json
+│
+├── backend/
+│   ├── ...
+│   └── package.json
+│
+└── README.md
+
+**GETTING STARTED**
+
+**PRE-Requisites**
 
 * Node.js
 * npm
 * MongoDB
 * Text Editor of Choice (VS-Code)
 
-Frontend Setup
+**Frontend Setup**
 
 1 Navigate to Frontend Directory
 
@@ -50,7 +63,7 @@ Frontend Setup
  npm run test
 
 
-BACKEND SETUP
+**BACKEND SETUP**
 
 1 Navigate to frontend directory
 
@@ -72,4 +85,4 @@ BACKEND SETUP
 
  npm run test
 
-HAPPY HACKING
+**HAPPY HACKING**
