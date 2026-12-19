@@ -20,6 +20,7 @@ A full-stack E-commerce platform for placing bids and auctions on products in re
 
 **PROJECT STRUCTURE**
 
+```text
 project-root/
 ├── frontend/
 │   ├── ...
@@ -30,7 +31,7 @@ project-root/
 │   └── package.json
 │
 └── README.md
-
+```
 **GETTING STARTED**
 
 **PRE-Requisites**
