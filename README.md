@@ -45,7 +45,8 @@ project-root/
 
 1 Navigate to Frontend Directory
 
- cd frontend
+ ```bash
+ cd frontend```
 
 2 Install dependencies
 
