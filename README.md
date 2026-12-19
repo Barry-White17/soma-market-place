@@ -41,6 +41,8 @@ project-root/
 * MongoDB
 * Text Editor of Choice (VS-Code)
 
+---
+
 **Frontend Setup**
 
 1 Navigate to Frontend Directory
